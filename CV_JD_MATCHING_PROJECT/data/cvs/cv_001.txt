@@ -1,0 +1,6 @@
+Nguyen Van A
+Position: Backend Developer
+
+Skills: Python, Django, SQL, Docker
+Experience: 2 years working as backend developer
+Education: Bachelor of Information Technology

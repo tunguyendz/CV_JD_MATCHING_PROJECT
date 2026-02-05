@@ -1,0 +1,7 @@
+We are looking for a Backend Developer.
+
+Requirements:
+- Strong Python and SQL skills
+- Experience with Django framework
+- At least 1 year of experience
+- Bachelor degree in Computer Science
